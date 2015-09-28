@@ -1,8 +1,6 @@
-# Managing Use-flags
-
 Use-flags are mandatory for almost every ebuild you will ever write. It makes the resulting package flexible to the users needs.
 
-## Adding Use-flags to your ebuild
+# Adding Use-flags to your ebuild
 
 Use-flags are added using the `IUSE`-variable.
 
@@ -15,9 +13,9 @@ Use-flags with a prepeding `+` are enabled by default. Use-flags with a prepedin
 IUSE="gnome-shell +gtk2 gtk3 metacity unity xfce-notify xfwm transparency -unity"
 ```
 
-## Creating dependencies ...
+# Creating dependencies ...
 
-### .. on other use-flags
+## .. on other use-flags
 
 Some of your useflags may depend on others.
 ```
@@ -35,7 +33,7 @@ REQUIRED_USE="|| ( gtk2 gtk3 )
 ```
 (The `?` indicates: If this useflag is set, require all useflags in the following parenthesis).
 
-### ... to other packages
+## ... to other packages
 
 Sometimes, a use-flag will enable a feature that requires additional packages.
 
