@@ -29,7 +29,7 @@ REQUIRED_USE="|| ( gtk2 gtk3 )"
 Further on, `transparency` depends on `gtk3`
 ```
 REQUIRED_USE="|| ( gtk2 gtk3 ) 
-    ?transparency ( gtk3 )"
+    transparency? ( gtk3 )"
 ```
 (The `?` indicates: If this useflag is set, require all useflags in the following parenthesis).
 
